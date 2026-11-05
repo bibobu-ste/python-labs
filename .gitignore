@@ -1,0 +1,12 @@
+@'
+.venv/
+__pycache__/
+.ruff_cache/
+.idea/
+labs/lab01/data/
+labs/lab03/data/*.sqlite3
+labs/lab03/data/*.sqlite3-*
+labs/lab03/data/*.db
+labs/lab03/data/*.db-*
+reports/
+'@ | Set-Content -Encoding utf8 .gitignore
