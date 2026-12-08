@@ -1,6 +1,7 @@
 .venv/
 __pycache__/
 .ruff_cache/
+.pytest_cache/
 .idea/
 labs/lab01/data/
 labs/lab03/data/*.sqlite3
